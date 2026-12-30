@@ -22,7 +22,7 @@ import {
 } from "recharts";
 import "./App.css";
 
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://supplyguard-pharma.onrender.com";
 
 function formatNumber(value) {
   return Number(value || 0).toLocaleString("en-IN");
